@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+python3 -B -m deferral_limit_check samples/ok_2026.json samples/ok_2027.json >/dev/null 2>&1 || { echo "expected exit 0 for the ok samples"; fail=1; }
+python3 -B -m deferral_limit_check samples/bad.json >/dev/null 2>&1
+[ $? -eq 1 ] || { echo "expected exit 1 for samples/bad.json"; fail=1; }
+python3 -B -m deferral_limit_check samples/bad_year.json >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for samples/bad_year.json"; fail=1; }
+python3 -B -m deferral_limit_check --bogus >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for --bogus"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail

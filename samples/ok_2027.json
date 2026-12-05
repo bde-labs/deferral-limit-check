@@ -1,0 +1,22 @@
+{
+  "year": 2027,
+  "birth_date": "1965-03-02",
+  "prior_year_box3_wages_this_employer": 17000000,
+  "plan": {"match": [{"rate": "1.00", "up_to_pct": "0.03"}, {"rate": "0.50", "up_to_pct": "0.05"}], "match_basis": "annual_true_up", "deemed_roth_catch_up": false},
+  "paychecks": [
+    {"date": "2027-01-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-02-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-03-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-04-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-05-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-06-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-07-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-08-28", "gross_comp": 1500000, "pretax": 318750, "roth": 0, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-09-28", "gross_comp": 1500000, "pretax": 0, "roth": 262500, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-10-28", "gross_comp": 1500000, "pretax": 0, "roth": 262500, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-11-28", "gross_comp": 1500000, "pretax": 0, "roth": 262500, "after_tax": 0, "employer_match": 60000},
+    {"date": "2027-12-28", "gross_comp": 1500000, "pretax": 0, "roth": 262500, "after_tax": 0, "employer_match": 60000}
+  ],
+  "hsa": {"months": [{"month": 1, "coverage": "family"}, {"month": 2, "coverage": "family"}, {"month": 3, "coverage": "family"}, {"month": 4, "coverage": "family"}, {"month": 5, "coverage": "family"}, {"month": 6, "coverage": "family"}, {"month": 7, "coverage": "family"}, {"month": 8, "coverage": "family"}, {"month": 9, "coverage": "family"}, {"month": 10, "coverage": "family"}, {"month": 11, "coverage": "family"}, {"month": 12, "coverage": "family"}], "spouse_family_share": "0.5", "last_month_rule": false, "testing_period_lost_month": null, "contributions": 550000},
+  "stated": {"catch_up_total": 1050000, "roth_catch_up_required": true, "correction_required": false, "annual_additions": 3270000, "match_shortfall": 0, "hsa_limit": 550000, "hsa_excess": 0}
+}

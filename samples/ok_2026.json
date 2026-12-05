@@ -1,0 +1,22 @@
+{
+  "year": 2026,
+  "birth_date": "1974-05-17",
+  "prior_year_box3_wages_this_employer": 14000000,
+  "plan": {"match": [{"rate": "1.00", "up_to_pct": "0.04"}], "match_basis": "per_pay", "deemed_roth_catch_up": false},
+  "paychecks": [
+    {"date": "2026-01-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-02-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-03-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-04-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-05-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-06-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-07-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-08-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-09-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-10-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-11-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000},
+    {"date": "2026-12-28", "gross_comp": 1200000, "pretax": 270000, "roth": 0, "after_tax": 0, "employer_match": 48000}
+  ],
+  "hsa": {"months": [{"month": 1, "coverage": "self"}, {"month": 2, "coverage": "self"}, {"month": 3, "coverage": "self"}, {"month": 4, "coverage": "self"}, {"month": 5, "coverage": "self"}, {"month": 6, "coverage": "self"}, {"month": 7, "coverage": "self"}, {"month": 8, "coverage": "self"}, {"month": 9, "coverage": "self"}, {"month": 10, "coverage": "self"}, {"month": 11, "coverage": "self"}, {"month": 12, "coverage": "self"}], "spouse_family_share": null, "last_month_rule": false, "testing_period_lost_month": null, "contributions": 440000},
+  "stated": {"catch_up_total": 790000, "roth_catch_up_required": false, "correction_required": false, "annual_additions": 3026000, "match_shortfall": 0, "hsa_limit": 440000, "hsa_excess": 0}
+}
