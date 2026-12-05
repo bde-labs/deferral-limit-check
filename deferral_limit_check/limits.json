@@ -1,0 +1,38 @@
+{
+  "2026": {
+    "402g": 2450000,
+    "catch_up_50": 800000,
+    "catch_up_60_63": 1125000,
+    "415c": 7200000,
+    "401a17": 36000000,
+    "roth_catch_up_wage_threshold_prior_year": 15000000,
+    "hsa_self": 440000,
+    "hsa_family": 875000,
+    "hsa_55": 100000,
+    "sources": {
+      "402g, catch_up_50, catch_up_60_63": "IRS Notice 2025-67",
+      "415c, 401a17": "IRS Notice 2025-67",
+      "roth_catch_up_wage_threshold_prior_year": "IRS Notice 2025-67 (2025 wages), 26 USC 414(v)(7)(A)",
+      "hsa_self, hsa_family": "IRS Rev. Proc. 2025-19",
+      "hsa_55": "26 USC 223(b)(3)"
+    }
+  },
+  "2027": {
+    "402g": 2550000,
+    "catch_up_50": 850000,
+    "catch_up_60_63": 1175000,
+    "415c": 7500000,
+    "401a17": 37500000,
+    "roth_catch_up_wage_threshold_prior_year": 15500000,
+    "hsa_self": 450000,
+    "hsa_family": 900000,
+    "hsa_55": 100000,
+    "sources": {
+      "402g, catch_up_50, catch_up_60_63": "IRS Notice 2026-66 and IR-2026-136",
+      "415c, 401a17": "IRS Notice 2026-66",
+      "roth_catch_up_wage_threshold_prior_year": "IRS Notice 2026-66 (2026 wages), 26 USC 414(v)(7)(A)",
+      "hsa_self, hsa_family": "IRS Rev. Proc. 2026-24",
+      "hsa_55": "26 USC 223(b)(3)"
+    }
+  }
+}
