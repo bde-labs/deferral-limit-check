@@ -1,0 +1,9 @@
+samples/ok_2026.json: deferral-cap info: deferrals 32400.00 of 32500.00 (402(g) 24500.00 plus catch-up 8000.00 at age 52 on December 31); catch-up used 7900.00
+samples/ok_2026.json: roth-catch-up info: Roth catch-up not required (prior-year wages 140000.00 against threshold 150000.00); 2026 is under the good-faith standard
+samples/ok_2026.json: annual-additions info: additions 30260.00 (deferrals without catch-up 24500.00, match 5760.00, after-tax 0.00) against the limit 72000.00 (415(c) 72000.00, compensation 144000.00); match shortfall 0.00
+samples/ok_2026.json: hsa-limit info: limit 4400.00 from 12 covered months (month by month 4400.00, last-month rule 4400.00); contributions 4400.00, excess 0.00
+samples/ok_2027.json: deferral-cap info: deferrals 36000.00 of 37250.00 (402(g) 25500.00 plus catch-up 11750.00 at age 62 on December 31); catch-up used 10500.00
+samples/ok_2027.json: roth-catch-up info: Roth catch-up required (prior-year wages 170000.00 against threshold 155000.00); 2027 is under the final regulations
+samples/ok_2027.json: annual-additions info: additions 32700.00 (deferrals without catch-up 25500.00, match 7200.00, after-tax 0.00) against the limit 75000.00 (415(c) 75000.00, compensation 180000.00); match shortfall 0.00
+samples/ok_2027.json: hsa-limit info: limit 5500.00 from 12 covered months (month by month 5500.00, last-month rule 5500.00); contributions 5500.00, excess 0.00
+files: 2, errors: 0, warnings: 0
